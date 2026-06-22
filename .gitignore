@@ -1,0 +1,17 @@
+*.o
+*.obj
+*.out
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+test_debug
+test_release
+
+*.dSYM/
+
+.DS_Store
+.vscode/
+.idea/
